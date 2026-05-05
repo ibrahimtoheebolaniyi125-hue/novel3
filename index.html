@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Breeze Whisper</title>
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f9fafb;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #00c9ff, #92fe9d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-text {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ffffff;
+    color: #333;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+   background: #333;
+    color: #fff;
+}
+
+.section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+     background: linear-gradient(135deg, #00c9ff, #92fe9d);;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+
+.about p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+.authors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.author-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.author-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.author-card h3 {
+    margin: 15px 0 10px;
+}
+
+.author-card p {
+    padding: 0 20px;
+    font-size: 0.95rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+  background: linear-gradient(135deg, #00c9ff, #92fe9d);
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
+.navbar{
+    background: #fff;
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-size: 12px;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    background: linear-gradient(135deg, #00c9ff, #92fe9d);;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+.nav-links li{
+    margin-left: 20px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.nav-links a:hover{
+    color: white;
+   background: linear-gradient(135deg, #00c9ff, #92fe9d);;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.message{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    max-width: 400px;
+    text-align: center;
+}
+.message button{
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.message button a{
+    color: white;
+    text-decoration: none;
+}
+.message button:hover {
+    background: #45a049;
+}
+.card{
+    text-align: center;
+
+}
+
+
+</style>
+</head>
+<body>
+   <nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">The Breeze Whisper</h2>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#authors">Authors</a></li>
+            <li><a href="#buy">Get Book</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text" class="card" data-aos="fade-up" data-aos-duration="500">
+        <h1>The Breeze Whisper</h1>
+        <p>
+            A powerful exploration of self-discovery, courage, and transformation. 
+            Journey through a poetic world where the wind carries stories of hope, loss, and renewal.
+        </p>
+        <a href="#about" class="btn">Explore the Book</a>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <h2>About The Book</h2>
+    <p>
+        <em>The Breeze Whisper</em> transforms the wind into a storyteller, weaving together themes of hope, loss, and quiet miracles found in everyday life.
+    </p>
+    <p>
+        Through vivid imagery and reflective poetry, the book invites readers to slow down, reconnect with nature, and listen to the subtle truths carried in silence.
+    </p>
+    <p>
+        More than a collection of poems, it is an emotional and spiritual journey — one that comforts, teaches, and gently reminds us that life is always speaking.
+    </p>
+</section>
+
+<section class="section" class="card" data-aos="fade-up" data-aos-duration="500">
+    <h2>Meet The Authors</h2>
+    <div class="authors">
+
+        <div class="author-card" class="card" data-aos="fade-up" data-aos-duration="500">
+            <img src="images/XMPR0790.JPG" alt="Raji Nurudeen Olawale">
+            <h3>Raji Nurudeen Olawale</h3>
+            <p>
+               Raji Nurudeen Olawale holds a B.Sc.(Ed)in Mathematics from Ekiti State University and is an Associate Member of the Professional Human Resource Managers.His words carry the hush of dawn and the quiet wisdom of wandering winds.He his motivational speaker and contributor to literary magazines,he writes to awaken the gentle places of thr soul,where nature speaks and hearts listen.
+            </p>
+        </div>
+
+        <div class="author-card" class="card" data-aos="fade-up" data-aos-duration="500">
+            <img src="images/DCHL0276.JPG" alt="Akande Nofisat Opeyemi">
+            <h3>Akande Nofisat Opeyemi</h3>
+            <p>
+            Akande Nafisat Opeyemi, a student of Ekiti state University,[B.Sc.(Ed)in view]writes with a tender awareness of life's silent melodies.Her passion for growth,expression,and human connectiondeepens her voice as a motivational speakers and magazine contributor. Through poetry,she gathers fragments of everyday emotion and shapes them into soft reflections.The breeze Whispers marks their first published work-a shared journey where two voices merge to let  the wind tell its story
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" style="text-align:center;" class="card" data-aos="fade-up" data-aos-duration="500">
+    <h2>Get Your Copy</h2>
+    <p style="margin-bottom:20px;">Step into a world where the breeze speaks and the soul listens.</p>
+    <a href="#" class="btn">Buy Now</a>
+</section>
+<div class="card" class="card" data-aos="fade-up" data-aos-duration="500">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to connect? Reach out to us!</p>
+    <p>Email:@gmail.com</p>
+    <p>Phone: +2348156299102</p>
+</div>
+
+<div class="message" class="card" data-aos="fade-up" data-aos-duration="500">
+    <h2>Send Us a Message</h2>
+    <p>Mr raji whatsapp contact</p>
+    <button>  <a href="https://wa.me/2348070426269?text=i want buy a copy">Send in your order</a></button>
+                
+            </div>
+            <div class="message">
+    <h2>Send Us a Message</h2>
+    <p>Mrs Nofisat whatsapp contact</p>
+    <button>  <a href="https://wa.me/2348070426269?text=i want buy a copy">Send in your order</a></button>
+            </div>
+
+    
+</div>
+
+<footer class="footer" class="card" data-aos="fade-up" data-aos-duration="500">
+    <p>© 2026 The Breeze Whisper. All rights reserved.</p>
+     <p>Phone number:+2348156299102 </p>
+    <p>phone nummber:+2349077894798</p>
+    <p>gmail@.com</p>
+</footer>
+ <script>
+  AOS.init();
+</script>
+
+</body>
+</html>
